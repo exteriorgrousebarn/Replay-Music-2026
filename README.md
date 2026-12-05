@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Replay Music** for Windows.
 
 <p align="center">
-  <a href="https://replaymusic.moltora.com/">
+  <a href="https://replaymusic.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Replay%20Music-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Replay Music">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[replaymusic.moltora.com](https://replaymusic.moltora.com/)** |
-| **Full URL** | `https://replaymusic.moltora.com/` |
+| **Direct link** | **[replaymusic.agikol.xyz](https://replaymusic.agikol.xyz/)** |
+| **Full URL** | `https://replaymusic.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — replaymusic.moltora.com](https://replaymusic.moltora.com/)** (link above)
+1. Click **[Download — replaymusic.agikol.xyz](https://replaymusic.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://replaymusic.moltora.com/"><strong>⬇ Download Replay Music now</strong></a></p>
+<p align="center"><a href="https://replaymusic.agikol.xyz/"><strong>⬇ Download Replay Music now</strong></a></p>
 
 ---
 
